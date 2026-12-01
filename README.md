@@ -80,3 +80,9 @@ Thy constancy should conflict my praise.
 And conquering o'er the mindels fall,
 And there thy coldness stoo
 ```
+
+
+## Inspired by
+
+[
+I Built an LLM from Scratch - Green Code](https://www.youtube.com/watch?v=s9w3gtgvNSU&t=226s)
